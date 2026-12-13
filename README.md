@@ -1,49 +1,53 @@
-<h2> Hi, I'm Gabriel Honda! <img src="https://media.giphy.com/media/Y0V3Gbcb6ZOUTmVeNL/giphy.gif" width="70"> </h2>
-<img align='right' src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/source.gif" width="230">
-<p><em>Computer Engineering student at <a href="http://ifmt.edu.br/"> Instituto Federal de Mato Grosso</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
-</em></p>
+<p align="center">
+  <img src="assets/terminal.gif" alt="Terminal animado: whoami, cat about.txt, cat stack.txt e cat projects.txt com minha apresentação, stack e projetos" width="100%" />
+</p>
 
-[![Linkedin: Gabriel Honda](https://img.shields.io/badge/-Gabriel%20Honda-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/gabriel-honda/)](https://www.linkedin.com/in/gabriel-honda/)
-[![GitHub Gabriel Honda](https://img.shields.io/github/followers/DA0HN?label=follow&style=social)](https://github.com/DA0HN)
+# Gabriel Honda
 
+**Tech Lead · Software Engineer · Cuiabá, MT**
 
-### A little more about me...  
+Tech Lead na Audsat e desenvolvedor back-end em Java e Kotlin. Trabalho com microsserviços, arquitetura de software e testes automatizados, e construo ferramentas para trabalhar com agentes de IA.
 
-```javascript
-const da0hn = {
-  code: [Kotlin, Java, Dart, Typescript, SQL, Neo4j],
-  tools: [Springboot, Angular, Flutter, Node],
-  learning: ["Microservices", "TDD", "Hexagonal Architecture"],
-}
-```
+## O que faço hoje
 
+- **Tech Lead na Audsat (desde ago/2025)** — microsserviços distribuídos e multitenant (Java, Spring Boot, Kubernetes) para monitoramento agrícola e análise de risco.
+- **Coordenador técnico do X-SIG (FAPEMAT)** — automação da prestação de contas para as bolsas da FAPEMAT: lê notas fiscais por OCR e valida os gastos contra o orçamento aprovado.
+- **Software Architecture e qualidade** — DDD, arquitetura hexagonal, Event-Driven e testes ponta a ponta com Playwright, Cucumber e Allure.
+- **AI tooling** — Claude Code e orquestração de vários agentes de código.
 
-<table border="0">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=DA0HN&show_icons=true&theme=tokyonight">
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DA0HN&hide=html,css&langs_count=9&show&theme=tokyonight&layout=compact">
-    </td> 
-  </tr>
-</table>
+## Projetos
 
-<table>
-  <tr>
-    <td>
-      <p align="center">
-      <a href="https://github.com/SubhamRaoniar28/github-readme-streak-stats">
-          <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Subham Raoniar's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=DA0HN&theme=radical"/>
-      </a>
-      </p>
-    </td>    
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/Ashutosh00710/github-readme-activity-graph"><img alt="Da0hn Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Da0hn&theme=synthwave-84" /></a>
-    </td>
-  </tr>
-</table>
+| Projeto | O que é |
+|---|---|
+| **X-SIG** (FAPEMAT) · privado | Automação da prestação de contas para as bolsas da FAPEMAT: lê notas fiscais por OCR e valida os gastos contra o orçamento aprovado |
+| **ArchX** · privado, em breve | Ferramenta desktop (Rust) que gera diagramas C4 navegáveis a partir do código-fonte, para entender e revisar a arquitetura de sistemas Java/Spring |
+| [hotel-booking-system-enhanced](https://github.com/da0hn/hotel-booking-system-enhanced) | TCC do IFMT revisitado: saga sobre RabbitMQ em quatro microsserviços |
+| [distributed-systems-experiment-lab](https://github.com/da0hn/distributed-systems-experiment-lab) | Laboratório para reproduzir e comparar problemas de sistemas distribuídos |
+| [lethal-company-cli](https://github.com/da0hn/lethal-company-cli) | Clone de um CLI em Rust, para aprender a linguagem |
+| [micro-restaurant](https://github.com/da0hn/micro-restaurant) | Microsserviços do fluxo de pedidos e entregas de um restaurante |
 
+## Stack
 
+| | |
+|---|---|
+| **Languages** | Java · Kotlin · TypeScript · Python · Rust (learning) |
+| **Back-end** | Spring Boot · Spring Cloud · Spring Security · Quarkus · Java EE · Nest.js |
+| **Data** | PostgreSQL · MongoDB · Redis · Neo4j · SQL Server · RabbitMQ · Kafka · AWS SQS/SNS |
+| **Infra/DevOps** | Docker · Kubernetes · K3s · ArgoCD · Ansible · Terraform · Jenkins · Rancher · AWS |
+| **Observability** | Prometheus · Grafana · Loki · Jaeger · OpenTelemetry |
+| **Testing** | JUnit · TDD · Testcontainers · Playwright · Cucumber · Allure |
+| **Architecture** | Software Architecture · Microservices · DDD · Hexagonal/Clean · Event-Driven · Saga/Outbox · SOLID |
+| **AI tooling** | Claude Code · OpenCode · multi-agent orchestration |
+
+## GitHub stats
+
+<p align="center">
+  <img src="assets/stats-overview.svg" alt="Estatísticas do GitHub: estrelas, commits, PRs, issues, contribuições e sequência atual" width="49%" />
+  <img src="assets/stats-languages.svg" alt="Linguagens mais usadas" width="49%" />
+</p>
+
+<sub>Cards gerados todo dia por GitHub Actions neste repositório.</sub>
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_Honda-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-honda/)
